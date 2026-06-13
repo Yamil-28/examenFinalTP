@@ -12,6 +12,10 @@ export default function ExerciseList() {
         imagen="/remada-curvada.png"
         nombre="Remada curvada"
       />
+      <ExerciseCard
+        imagen="/remada-unilateral.png"
+        nombre="Remada unilateral"
+      />
     </div>
   );
 }
