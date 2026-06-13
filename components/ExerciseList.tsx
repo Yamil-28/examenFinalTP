@@ -16,6 +16,10 @@ export default function ExerciseList() {
         imagen="/remada-unilateral.png"
         nombre="Remada unilateral"
       />
+       <ExerciseCard
+        imagen="/levantamento-terra.png"
+        nombre="Levantamento terra"
+      />
     </div>
   );
 }
