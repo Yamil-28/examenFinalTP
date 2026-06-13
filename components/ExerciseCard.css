@@ -1,0 +1,36 @@
+.card {
+  background-color: #22232c;
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+}
+
+.card-image {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card-info {
+  margin-left: 15px;
+  flex: 1;
+}
+
+.card-info h3 {
+  color: white;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.card-info p {
+  color: #b0b0b0;
+  font-size: 12px;
+}
+
+.arrow {
+  color: #8d8d8d;
+  font-size: 24px;
+}
