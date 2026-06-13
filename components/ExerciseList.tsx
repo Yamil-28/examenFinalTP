@@ -8,6 +8,10 @@ export default function ExerciseList() {
         imagen="/puxada-frontal.png"
         nombre="Puxada frontal"
       />
+        <ExerciseCard
+        imagen="/remada-curvada.png"
+        nombre="Remada curvada"
+      />
     </div>
   );
 }
